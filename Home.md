@@ -4,6 +4,8 @@ _**More immersive, more realistic. A bullet's a bullet, and Night City is full o
 
 ***
 
+**STILL IN DRAFT**
+
 ## CyberpunkTHING Principles:
 * Aiming for an unleveled world which still has a strong sense of character progression i.e. allows the player to later destroy enemies who killed you early on. 
 * Enemies should get more difficult because they are more capable, not because they have more health. Bullet sponges exist only when they have heavier armor, or specialized cyberware to do so.
